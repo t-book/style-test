@@ -1,0 +1,24 @@
+{
+  "version": "1.0",
+  "description": "Survey2GIS Style Repository",
+  "styles": [
+    {
+      "id": "default",
+      "name": "Standard",
+      "version": "1.0.0",
+      "description": "Standarddarstellung fuer Survey2GIS Daten mit klaren Farben und einfachen Symbolen.",
+      "path": "default/qml",
+      "author": "Survey2GIS Team",
+      "preview": "default/preview.png"
+    },
+    {
+      "id": "sketchy",
+      "name": "Sketchy",
+      "version": "1.0.0",
+      "description": "Sketchy handgezeichneter Stil mit SVG-Markern fuer Vermessungspunkte.",
+      "path": "sketchy/qml",
+      "author": "Survey2GIS Team",
+      "preview": "sketchy/preview.png"
+    }
+  ]
+}
